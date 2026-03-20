@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>MONA</title>
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+    @font-face {
+        font-family: 'Simpsonfont';
+        src: url('fonts/Simpsonfont.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: 'Beauty';
+        src: url('fonts/Beauty.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    body {
+        font-family: 'Simpsonfont', Arial, sans-serif;
+    }
+
+    .sub-text {
+        font-family: 'Beauty', Arial, sans-serif;
+    }
+
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0 80px;
+    padding-top: 10px;
+    background-color: skyblue;
+    font-family: 'Horror Font', sans-serif;
+    color: white;
+    overflow: visible;
+    position: relative;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  /* Контейнер для тексту */
+  .text-container {
+    position: fixed;
+    top: 10px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* центр по горизонталі для дочірніх елементів */
+    z-index: 1000;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .text-container .main-text {
+    font-size: 30px;
+    font-family: 'Simpsonfont';
+    text-align: center; /* центр рядка */
+  }
+
+  .text-container .sub-text {
+    font-size: 30px;
+    line-height: 0.5; /* щільно під першим рядком */
+    font-family: 'Beauty';
+    text-align: center; /* центр під першим рядком */
+  }
+
+</style>
+</head>
+<body>
+
+<div class="gallery">
+  <img src="photos/mona_1.webp" alt="1. Alien">
+  <img src="photos/mona_2.webp" alt="2. Psycho">
+  <img src="photos/mona_3.png" alt="3. Shining">
+  <img src="photos/mona_4.webp" alt="4. Aliens">
+  <img src="photos/mona_5.webp" alt="5. Thing">
+  <img src="photos/mona_6.webp" alt="6. Jaws">
+  <img src="photos/mona_7.jpg" alt="7. Exorcist">
+  <img src="photos/mona_8.webp" alt="8. Rosemary's Baby">
+  <img src="photos/mona_9.webp" alt="9. Get out">
+  <img src="photos/mona_10.webp" alt="10. Let the right one in">
+  <img src="photos/mona_11.webp" alt="1. Alien">
+  <img src="photos/mona_12.webp" alt="2. Psycho">
+  <img src="photos/mona_13.webp" alt="3. Shining">
+  <img src="photos/mona_14.webp" alt="4. Aliens">
+  <img src="photos/mona_15.webp" alt="5. Thing">
+  <img src="photos/mona_16.webp" alt="6. Jaws">
+  <img src="photos/mona_17.webp" alt="7. Exorcist">
+  <img src="photos/mona_18.webp" alt="8. Rosemary's Baby">
+  <img src="photos/mona_19.webp" alt="9. Get out">
+  <img src="photos/mona_20.webp" alt="10. Let the right one in">
+</div>
+
+<div class="text-container">
+  <div class="main-text">MONA</div>
+  <div class="sub-text">my top 100</div>
+</div>
+
+</body>
+</html>

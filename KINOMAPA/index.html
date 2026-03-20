@@ -1,0 +1,358 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Кіно-сайт</title>
+<style>
+  body {
+    font-family: Calibri, sans-serif;
+    padding: 10px;
+    background-color: #f5f5f5;
+    position: relative; /* ОБОВ’ЯЗКОВО */
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 10px; /* відстань між номерами і таблицею */
+    justify-content: center;
+  }
+
+  .numbers {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: right;
+    font-size: 12px;
+    line-height: 1.98em; /* вирівнювання по висоті рядків таблиці */
+  }
+
+.first-block {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 0 auto; /* ЦЕНТР */
+}
+
+  table {
+    border-collapse: collapse;
+    width: 40vw;
+    height: 40vw;
+    table-layout: fixed; /* 🔥 ОЦЕ ВИРІВНЮЄ КОЛОНКИ */
+  }
+
+  th {
+    padding: 5px;
+    text-align: center;
+    font-size: 12px;
+    word-wrap: break-word;
+  }
+  
+  td {
+    border: 1px solid black;
+    padding: 0px;
+    text-align: center;
+    font-size: 12px;
+    word-wrap: break-word;
+  }
+
+  .gap td{
+    height:14px;
+    border:none;
+    background:#f5f5f5;
+  }
+
+  /* Заголовки */
+  th.K { background-color: #4da6ff; color: #000; }
+  th.C { background-color: #99cc33; color: #000; }
+  th.M { background-color: #ffff66; color: #000; }
+  th.A { background-color: #ff99cc; color: #000; }
+  th.П { background-color: #ff9999; color: #000; }
+
+  th.тематики   { background-color: #cce6ff; color: #000; }
+  th.постери    { background-color: #ccff99; color: #000; }
+  th.компіляції { background-color: #ffff99; color: #000; }
+  th.тайпи      { background-color: #ffccff; color: #000; }
+  th.решта      { background-color: #ffcccc; color: #000; }
+
+  td.K { background-color: #4da6ff; }
+  td.C { background-color: #99cc33; }
+  td.M { background-color: #ffff66; }
+  td.A { background-color: #ff99cc; }
+  td.П { background-color: #ff9999; }
+
+  td.тематики   { background-color: #cce6ff; }
+  td.постери    { background-color: #ccff99; }
+  td.компіляції { background-color: #ffff99; }
+  td.тайпи      { background-color: #ffccff; }
+  td.решта      { background-color: #ffcccc; }
+
+  /* букви під таблицею */
+  .letters {
+    display: flex;
+    margin-left: 0; /* під номери не зміщує */
+    margin-top: 8px;
+  }
+  .letters div {
+    width: calc(40vw / 5); /* ширина кожної колонки */
+    text-align: center;
+    font-size: 12px;
+  }
+
+/* СТИЛЬ ТІЛЬКИ ДЛЯ ДРУГОЇ ТАБЛИЦІ */
+.second-table table {
+  border-collapse: collapse;
+  width: 8vw;
+  height: 50px;
+  table-layout: fixed; /* щоб колонки точно рівні */
+}
+
+
+.second-table td {
+  border: 0px solid pink;
+  height: calc(1em * 2);
+}
+
+
+.second-table th {
+  border: none;
+  height: calc(1.98em * 2);
+}
+
+
+.second-table th,
+.second-table td {
+  padding: 0px;
+  text-align: center;
+  box-sizing: border-box; /* враховуємо border у ширині */
+  font-size: 12px;
+  background-color: #ffe066;
+}
+/* LGBT горизонтальні смуги з розмитим переходом */
+.second-table th.K {
+  background: linear-gradient(
+    to bottom,
+    #e40303,  /* червоний */
+    #ff8c00,  /* оранжевий */
+    #ffed00,  /* жовтий */
+    #008026,  /* зелений */
+    #004dff,  /* синій */
+    #750787   /* фіолетовий */
+  );
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* М’які, приглушені, але кольорові градієнти для рядів другої таблиці */
+.second-table tbody tr:first-child td.K {
+  background: linear-gradient(to bottom, #e57373, #ffb74d); /* червоний → оранжевий м’який */
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.second-table tbody tr:nth-child(2) td.C {
+  background: linear-gradient(to bottom, #fff176, #81c784); /* жовтий → зелений м’який */
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.second-table tbody tr:nth-child(3) td.M {
+  background: linear-gradient(to bottom, #64b5f6, #ba68c8); /* синій → фіолетовий м’який */
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.second-table .gap td {
+  height: 23px;
+  border: none;
+  background: #f5f5f5;
+}
+
+.second-table {
+  position: absolute;
+  right: 180px;   /* відступ від правого краю */
+  top: 10px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+ <div class="first-block">
+  <div class="numbers">
+     <br>
+     <br> 
+     <br>
+    1<br>
+    2<br>
+    3<br>
+    4<br>
+    5<br>
+    6<br>
+    7<br>
+    8<br>
+    9<br>
+    10<br>
+    11<br>
+    12<br>
+    13<br>
+    14<br>
+    15<br>
+    16<br>
+    17<br>
+    18<br>
+    19<br>
+    20
+  </div>
+
+  <div>
+    <table>
+      <thead>
+        <tr>
+          <th class="K">КІНО</th>
+          <th class="C">СЕРІАЛИ</th>
+          <th class="M">МУЛЬТИКИ</th>
+          <th class="A">АКТРИНІ</th>
+          <th class="П">ПЕРСОНИ</th>
+        </tr>
+        <tr>
+          <th class="тематики">тематики</th>
+          <th class="постери">постери</th>
+          <th class="компіляції">компіляції</th>
+          <th class="тайпи">тайпи</th>
+          <th class="решта">решта</th>
+        </tr>
+      </thead>
+
+      <tr class="gap">
+        <td colspan="5"></td>
+      </tr>
+
+      <tbody>
+        <tr><td class="K"><a href="drama.html" target="_blank" style="text-decoration:none; color:inherit;">ДРАМА</a></td>
+            <td class="C"><a href="disney.html" target="_blank" style="text-decoration:none; color:inherit;">DISNEY</a></td>
+            <td class="M">актрін100</td>
+            <td class="A">actors100</td>
+            <td class="П">текст</td></tr> 
+
+        <tr><td class="K">КОМЕДІЯ</td>
+            <td class="C">TOP 100 REST</td>
+            <td class="M">top4</td>
+            <td class="A">DIRECTORS</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">ТРІЛЛЕР</td>
+            <td class="C">3D</td>
+            <td class="M">top5-8</td>
+            <td class="A">шоу</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K"><a href="horror.html" target="_blank" style="text-decoration:none; color:inherit;">ХОРРОР</a></td>
+            <td class="C">USSR</td>
+            <td class="M">top9-12</td>
+            <td class="A">oscar</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">ЕКШН</td>
+            <td class="C">EUROPE</td>
+            <td class="M">top13-16</td>
+            <td class="A">канни</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">ФАНТАСТИКА</td>
+            <td class="C">ANIME</td>
+            <td class="M">top17-20</td>
+            <td class="A">бренди</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">ФЕНТЕЗІ</td>
+            <td class="C">COUNTRIES</td>
+            <td class="M">top21-30</td>
+            <td class="A">KING</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">МЕЛОДРАМА</td>
+            <td class="C">MITHOLOGY</td>
+            <td class="M">top31-40</td>
+            <td class="A">1 ACTORS</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">ДЕТЕКТИВ</td>
+            <td class="C">XMAS</td>
+            <td class="M">top41-50</td>
+            <td class="A">10 ACTORS</td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="K">МЮЗИКЛ</td>
+            <td class="C">services</td>
+            <td class="M">ROSE</td>
+            <td class="A"><a href="mona.html" target="_blank" style="text-decoration:none; color:inherit;">MONA</a></td>
+            <td class="П">текст</td></tr>
+
+        <tr><td class="тематики">трагедія</td>
+            <td class="постери">почтери</td>
+            <td class="компіляції"><a href="nick.html" target="_blank" style="text-decoration:none; color:inherit;">NICK</a></td>
+            <td class="тайпи">REMBO</td><td class="решта">текст</td></tr>
+
+        <tr><td class="тематики">пригоди</td><td class="постери">top 100 rest</td><td class="компіляції">FURY</td><td class="тайпи">JIM</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">історичний</td><td class="постери">Simpsons</td><td class="компіляції">WILL</td><td class="тайпи">BRED</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">кримінал</td><td class="постери">Simpsons</td><td class="компіляції">HOLLY</td><td class="тайпи">FREDDY</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">вампіри</td><td class="постери">Simpsons</td><td class="компіляції">MOON</td><td class="тайпи">THRILLER</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">дитячі</td><td class="постери">disney princes</td><td class="компіляції">QUEEN</td><td class="тайпи">wwe</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">різдвяні</td><td class="постери">tnmt</td><td class="компіляції">LOLA</td><td class="тайпи">північні</td><td class="решта">нужний текст</td></tr>
+        <tr><td class="тематики">нло</td><td class="постери">pokemon</td><td class="компіляції">Eternal</td><td class="тайпи">сакральні М</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">супергерої</td><td class="постери">hey, arnold!</td><td class="компіляції">MONA</td><td class="тайпи">сакральні С</td><td class="решта">текст</td></tr>
+        <tr><td class="тематики">меч і сандалі</td><td class="постери">Multyki nevi</td><td class="компіляції">Naruto</td><td class="тайпи">сакральні к</td><td class="решта">текст</td></tr>
+      </tbody>
+    </table>
+
+    <!-- букви під таблицею -->
+    <div class="letters">
+      <div>A</div>
+      <div>B</div>
+      <div>C</div>
+      <div>D</div>
+      <div>E</div>
+    </div>
+ </div>
+  </div>
+
+
+  <!-- ДРУГА таблиця вставляється ТУТ -->
+<div class="second-table">
+  <table>
+    <thead>
+      <tr>
+        <th class="K">ТРИ<br>ВСЕВИШНИХ<br>ГРАН-ПРІ</th>
+      </tr>
+
+    </thead>
+
+    <tr class="gap">
+      <td></td>
+    </tr>
+
+    <tbody>
+      <tr>
+        <td class="K">кіночмотрім</td>
+      </tr>
+      <tr>
+        <td class="C">чмарґомендейшн</td>
+      </tr>
+      <tr>
+        <td class="M">антіреґойєндейшн</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</div>
+
+</body>
+</html>

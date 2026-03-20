@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>HORROR</title>
+<!-- Підключення Google Fonts, приклад: Roboto та Creepster -->
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0 80px;
+    padding-top: 10px;
+    background-color: black;
+    font-family: 'Horror Font', sans-serif; /* тут можна змінювати шрифт */
+    color: white;
+    overflow: visible; /* команда активності overflow: hidden; */
+    
+    position: relative;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  /* Контейнер для тексту */
+  .text-container {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* вирівнювання по правому краю */
+    gap: 2px; /* мінімальна відстань між рядками */
+    z-index: 1000;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .text-container .main-text {
+    font-size: 30px;
+    font-family: 'Horror Font'; /* інший шрифт для заголовка */
+  }
+
+  .text-container .sub-text {
+    font-size: 16px;
+    line-height: 0.5; /* щільно під першим рядком */
+    font-family: 'Horror Font'; /* можна змінювати */
+  }
+
+</style>
+</head>
+<body>
+
+<div class="gallery">
+  <img src="photos/1.webp" alt="1. Alien">
+  <img src="photos/2.webp"  alt="2. Psycho">
+  <img src="photos/3.webp" alt="3. Shining">
+  <img src="photos/4.webp" alt="4. Aliens">
+  <img src="photos/5.webp" alt="5. Thing">
+  <img src="photos/6.webp" alt="6. Jaws">
+  <img src="photos/7.webp" alt="7. Exorcist">
+  <img src="photos/8.webp"  alt="8. Rosemary's Baby">
+  <img src="photos/9.webp" alt="9. Get out">
+  <img src="photos/10.webp" alt="10. Let the right one in">
+  <img src="photos/11.webp" alt="1. Alien">
+  <img src="photos/12.webp" alt="2. Psycho">
+  <img src="photos/13.webp" alt="3. Shining">
+  <img src="photos/14.webp"  alt="4. Aliens">
+  <img src="photos/15.webp" alt="5. Thing">
+  <img src="photos/16.webp" alt="6. Jaws">
+  <img src="photos/17.webp" alt="7. Exorcist">
+  <img src="photos/18.webp" alt="8. Rosemary's Baby">
+  <img src="photos/19.webp"  alt="9. Get out">
+  <img src="photos/20.webp" alt="10. Let the right one in">
+  <img src="photos/21.webp" alt="1. Alien">
+  <img src="photos/22.webp"  alt="2. Psycho">
+  <img src="photos/23.webp" alt="3. Shining">
+  <img src="photos/24.webp" alt="4. Aliens">
+  <img src="photos/25.webp" alt="5. Thing">
+  <img src="photos/26.webp" alt="6. Jaws">
+  <img src="photos/27.webp" alt="7. Exorcist">
+  <img src="photos/28.webp"  alt="8. Rosemary's Baby">
+  <img src="photos/29.webp" alt="9. Get out">
+  <img src="photos/30.webp" alt="10. Let the right one in">
+  <img src="photos/31.webp" alt="1. Alien">
+  <img src="photos/32.webp" alt="2. Psycho">
+  <img src="photos/33.webp" alt="3. Shining">
+  <img src="photos/34.webp"  alt="4. Aliens">
+  <img src="photos/35.webp" alt="5. Thing">
+  <img src="photos/36.webp" alt="6. Jaws">
+  <img src="photos/37.webp" alt="7. Exorcist">
+  <img src="photos/38.webp" alt="8. Rosemary's Baby">
+  <img src="photos/39.webp"  alt="9. Get out">
+  <img src="photos/40.webp" alt="10. Let the right one in">
+  <img src="photos/41.webp" alt="1. Alien">
+  <img src="photos/42.webp" alt="2. Psycho">
+  <img src="photos/43.webp" alt="3. Shining">
+  <img src="photos/44.webp"  alt="4. Aliens">
+  <img src="photos/45.webp" alt="5. Thing">
+  <img src="photos/46.webp" alt="6. Jaws">
+  <img src="photos/47.webp" alt="7. Exorcist">
+  <img src="photos/48.webp" alt="8. Rosemary's Baby">
+  <img src="photos/49.webp"  alt="9. Get out">
+  <img src="photos/50.webp" alt="10. Let the right one in">
+  <img src="photos/51.webp">
+  <img src="photos/55.webp">
+  <img src="photos/53.webp">
+  <img src="photos/54.webp">
+  <img src="photos/52.webp">
+  <img src="photos/56.webp">
+  <img src="photos/57.webp">
+  <img src="photos/58.webp">
+  <img src="photos/59.webp">
+  <img src="photos/60.webp">
+  <img src="photos/61.webp">
+  <img src="photos/62.webp">
+  <img src="photos/63.webp">
+  <img src="photos/64.webp">
+  <img src="photos/65.webp">
+  <img src="photos/66.webp">
+  <img src="photos/67.webp">
+  <img src="photos/68.webp">
+  <img src="photos/69.webp">
+  <img src="photos/70.webp">
+  <img src="photos/72.webp">
+  <img src="photos/71.webp">
+  <img src="photos/73.webp">
+  <img src="photos/74.webp">
+  <img src="photos/75.webp">
+  <img src="photos/76.webp">
+  <img src="photos/77.webp">
+  <img src="photos/78.webp">
+  <img src="photos/79.webp">
+  <img src="photos/80.webp">
+  <img src="photos/81.webp">
+  <img src="photos/82.webp">
+  <img src="photos/83.webp">
+  <img src="photos/84.webp">
+  <img src="photos/85.webp">
+  <img src="photos/86.webp">
+  <img src="photos/87.webp">
+  <img src="photos/88.webp">
+  <img src="photos/89.webp">
+  <img src="photos/90.webp">
+  <img src="photos/91.webp">
+  <img src="photos/92.webp">
+  <img src="photos/93.webp">
+  <img src="photos/94.webp">
+  <img src="photos/95.webp">
+  <img src="photos/96.webp">
+  <img src="photos/97.webp">
+  <img src="photos/98.webp">
+  <img src="photos/99.webp">
+  <img src="photos/100.webp">
+</div>
+
+<div class="text-container">
+  <div class="main-text">HORROR</div>
+  <div class="sub-text">TOP lOO IMDB</div>
+</div>
+
+</body>
+</html>
